@@ -1,6 +1,6 @@
 # Arquivos brutos e anotações locais (não enviar ao repositório)
 _raw/
-*.mp4
+/*.mp4
 info.txt
 
 # Vercel / Sistema
