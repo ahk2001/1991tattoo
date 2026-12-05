@@ -1,0 +1,215 @@
+{
+  "brand": {
+    "name": "1991 Tattoo",
+    "tagline": "Estudio de Tatuajes",
+    "city": "Granada",
+    "neighborhood": "Cúllar Vega",
+    "year": "2026"
+  },
+  "seo": {
+    "title": "1991 TATTOO — Estudio de Tatuajes en Granada (Cúllar Vega)",
+    "description": "Estudio de tatuajes en Cúllar Vega, Granada. Especialistas en Black & Grey, Neojaponés, Blackwork, Realismo, Anime e Ilustrativo bajo protocolo sanitario homologado."
+  },
+  "contact": {
+    "whatsapp": "34689885603",
+    "phone_display": "+34 689 88 56 03",
+    "instagram_handle": "andresextremo",
+    "instagram_url": "https://www.instagram.com/andresextremo",
+    "address": "C. Aljibe Vieja, 8, local i · 18195 Cúllar Vega, Granada",
+    "schedule": "Lunes a Sábado · 11:00 a 20:00 (con cita previa)",
+    "maps_query": "1991 Tattoo, C. Aljibe Vieja, 8, 18195 Cúllar Vega, Granada, España",
+    "whatsapp_default_msg": "Hola 1991 Tattoo, quiero pedir presupuesto para un tatuaje."
+  },
+  "legal": {
+    "company_name": "1991 Tattoo · Andrés López",
+    "legal_address": "C. Aljibe Vieja, 8, local i, 18195 Cúllar Vega, Granada, España",
+    "health_registry_region": "Andalucía",
+    "nif_cif": "",
+    "email": ""
+  },
+  "images": {
+    "hero_desktop": "assets/images/homedesktop.png",
+    "hero_mobile": "assets/images/homemobile.png",
+    "studio_space": "assets/images/studio-space.png"
+  },
+  "works_section": {
+    "statement_html": "Piezas reales <span>sin filtros ni retoques.</span> Tinta sólida, trazo preciso y cicatrización honesta <span>en nuestra piel.</span>",
+    "items": [
+      {
+        "image": "assets/images/tattoo-01.jpg",
+        "alt": "Tatuaje en pecho y hombros de dragón, serpiente y lettering Amor en negro y grises",
+        "title": "Dragón y serpiente",
+        "category": "blackgrey",
+        "artist": "Andrés López",
+        "style_label": "Black & Grey · Pecho completo",
+        "year": "2025",
+        "caption": "BLACK & GREY / ANDRÉS LÓPEZ · PECHO Y HOMBROS · COMPOSICIÓN INTEGRAL DE DRAGÓN, SERPIENTE Y LETTERING"
+      },
+      {
+        "image": "assets/images/tattoo-02.jpg",
+        "alt": "Tatuaje de espalda completa estilo japonés con máscara Oni y geometría en negro",
+        "title": "Máscara Oni",
+        "category": "japones",
+        "artist": "Andrés López",
+        "style_label": "Neojaponés · Espalda completa",
+        "year": "2025",
+        "caption": "NEOJAPONÉS / ANDRÉS LÓPEZ · ESPALDA COMPLETA · MÁSCARA ONI CON CONTRASTES EN NEGRO Y ROJO"
+      },
+      {
+        "image": "assets/images/tattoo-03.jpg",
+        "alt": "Tatuaje realista en blanco y negro de gorila con corona en la espalda",
+        "title": "Gorila y corona",
+        "category": "realismo",
+        "artist": "Andrés López",
+        "style_label": "Realismo · Espalda",
+        "year": "2025",
+        "caption": "REALISMO / ANDRÉS LÓPEZ · ESPALDA · GORILA CON CORONA EN SOMBRAS BLACK & GREY"
+      },
+      {
+        "image": "assets/images/tattoo-04.jpg",
+        "alt": "Tatuaje blackwork geométrico y polinesio de manga completa en brazo",
+        "title": "Manga geométrica",
+        "category": "blackwork",
+        "artist": "Andrés López",
+        "style_label": "Blackwork · Manga completa",
+        "year": "2024",
+        "caption": "BLACKWORK / ANDRÉS LÓPEZ · BRAZO COMPLETO · GEOMETRÍA SAGRADA Y TRAMADO ORNAMENTAL"
+      },
+      {
+        "image": "assets/images/tattoo-05.jpg",
+        "alt": "Tatuaje ilustrativo de anime Dragon Ball en pierna completa en blanco y negro",
+        "title": "Dragon Ball leg sleeve",
+        "category": "ilustrativo",
+        "artist": "Andrés López",
+        "style_label": "Ilustrativo / Anime · Pierna completa",
+        "year": "2024",
+        "caption": "ILUSTRATIVO / ANDRÉS LÓPEZ · PIERNA COMPLETA · COMPOSICIÓN MANGA EN TRAMADO Y NEGRO SÓLIDO"
+      }
+    ]
+  },
+  "artist": {
+    "role_eyebrow": "Artista residente · Fundador",
+    "name": "Andrés López",
+    "specialty": "Black & Grey, Neojaponés & Ilustrativo",
+    "image": "assets/images/artist-01.png",
+    "alt": "Andrés López tatuando en 1991 Tattoo, Cúllar Vega, Granada"
+  },
+  "showcase": {
+    "eyebrow": "Archivo técnico · Sin filtros",
+    "heading": "Piezas en detalle",
+    "items": [
+      {
+        "image": "assets/images/tattoo-06.jpg",
+        "alt": "Tatuaje de espalda completa con Ganesha y mandala ornamental en blackwork",
+        "tab_title": "Ganesha y mandala",
+        "tab_subtitle": "Ornamental · Andrés López",
+        "stage_title": "Ganesha y mandala en espalda",
+        "desc": "Proyecto de espalda completa diseñado sobre la anatomía dorsal, combinando puntillismo ornamental, negros sólidos y un detalle floral en color.",
+        "artist": "Andrés López",
+        "zone": "Espalda completa",
+        "duration": "Varias sesiones · Blackwork",
+        "style": "Ornamental"
+      },
+      {
+        "image": "assets/images/tattoo-07.jpg",
+        "alt": "Tatuaje neojaponés en espalda completa de máscara Hannya y cráneos con toques en rojo",
+        "tab_title": "Hannya y cráneos",
+        "tab_subtitle": "Neojaponés · Andrés López",
+        "stage_title": "Hannya y cráneos en espalda",
+        "desc": "Composición de gran formato con líneas potentes y barridos de sombra en grises, rematada con acentos en rojo para aportar profundidad y lectura a distancia.",
+        "artist": "Andrés López",
+        "zone": "Espalda completa",
+        "duration": "Varias sesiones · Neojaponés",
+        "style": "Neojaponés"
+      },
+      {
+        "image": "assets/images/tattoo-08.jpg",
+        "alt": "Tatuaje realista a color en gemelo de amortiguador Öhlins rasgando la piel",
+        "tab_title": "Amortiguador Öhlins 3D",
+        "tab_subtitle": "Realismo Color · Andrés López",
+        "stage_title": "Amortiguador Öhlins en gemelo",
+        "desc": "Pieza biomecánica a todo color con efecto de piel rasgada, brillos metálicos y volumen tridimensional adaptado al movimiento del gemelo.",
+        "artist": "Andrés López",
+        "zone": "Gemelo",
+        "duration": "1 sesión · Realismo Color",
+        "style": "Realismo Color"
+      },
+      {
+        "image": "assets/images/tattoo-09.jpg",
+        "alt": "Tatuaje chicano de lettering en antebrazo y mano",
+        "tab_title": "Lettering antebrazo y mano",
+        "tab_subtitle": "Lettering · Andrés López",
+        "stage_title": "Lettering Chicano en antebrazo",
+        "desc": "Caligrafía personalizada a mano alzada cubriendo antebrazo y dorso de la mano, equilibrando rellenos oscuros, filigranas y sombreado suave.",
+        "artist": "Andrés López",
+        "zone": "Antebrazo y mano",
+        "duration": "1 sesión · Lettering",
+        "style": "Lettering"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Clientes que confían en nuestra tinta.",
+    "subtitle": "Opiniones reales sobre el trato, la limpieza del estudio privado y el resultado tras la cicatrización.",
+    "items": [
+      {
+        "quote": "\"Un estudio súper limpio y con muy buen rollo. Andrés te asesora desde el primer minuto y cuida cada detalle del diseño.\"",
+        "detail": "Fui para una pieza grande en Black & Grey y superó todas mis expectativas. Cicatrización perfecta.",
+        "author": "Javier Morales",
+        "initials": "JM",
+        "style": "Black & Grey"
+      },
+      {
+        "quote": "\"Trato cercano, sin prisas y un espacio privado donde te sientes súper cómodo durante toda la sesión.\"",
+        "detail": "Abrió todo el material delante de mí y me explicó paso a paso los cuidados posteriores.",
+        "author": "Elena Ruiz",
+        "initials": "ER",
+        "style": "Ornamental"
+      },
+      {
+        "quote": "\"Le llevé una idea de manga geométrica y la adaptó al brazo al milímetro. Trazos muy limpios y negros sólidos.\"",
+        "detail": "Presupuesto claro por WhatsApp desde el principio y puntualidad total en cada cita.",
+        "author": "Pablo Sánchez",
+        "initials": "PS",
+        "style": "Blackwork"
+      },
+      {
+        "quote": "\"Repetiré seguro. Ya llevo dos piezas con Andrés y la calidad tanto en sombreado como en línea es brutal.\"",
+        "detail": "Fácil acceso en Cúllar Vega y ambiente muy profesional de principio a fin.",
+        "author": "Lucía Martín",
+        "initials": "LM",
+        "style": "Ilustrativo"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Cómo funciona la señal para reservar cita?",
+      "answer": "Para bloquear día y sesión solicitamos una señal previa (por Bizum, efectivo o en el estudio) que se descuenta íntegramente del precio final del tatuaje. Si necesitas cambiar la fecha, avísanos con al menos 48 horas de antelación."
+    },
+    {
+      "question": "¿Qué cuidados debo seguir después de tatuarme?",
+      "answer": "Al terminar colocamos un parche protector transpirable o film según la pieza y te explicamos la guía completa: lavado con jabón neutro, hidratación ligera sin exceso, evitar sol directo, piscina o mar durante 15 días y no rascar las costras."
+    },
+    {
+      "question": "¿Cuál es la edad mínima para tatuarse?",
+      "answer": "La edad mínima en nuestro estudio es de 18 años cumplidos, presentando DNI, NIE o pasaporte en vigor el día de la sesión. No realizamos tatuajes a menores aunque vengan acompañados."
+    },
+    {
+      "question": "¿Qué métodos de pago aceptáis en el estudio?",
+      "answer": "Aceptamos Bizum y efectivo en el estudio. Escríbenos por WhatsApp si tienes cualquier duda antes de tu cita."
+    },
+    {
+      "question": "¿Hacéis proyectos grandes de espalda o manga completa?",
+      "answer": "Sí. Trabajamos piezas de gran formato por sesiones planificadas. Envíanos tu idea, zona del cuerpo y tamaño aproximado por WhatsApp para valorar el diseño y darte un presupuesto orientativo."
+    }
+  ],
+  "triage": {
+    "styles": ["Black & Grey", "Neojaponés", "Blackwork", "Realismo", "Ilustrativo / Anime", "Lettering", "A consultar"],
+    "slots": [
+      { "label": "Flexible", "value": "Flexible", "default": true },
+      { "label": "Mañana", "value": "Mañana (11:00–14:30)", "default": false },
+      { "label": "Tarde", "value": "Tarde (16:00–20:00)", "default": false }
+    ]
+  }
+}
