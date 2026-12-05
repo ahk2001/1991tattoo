@@ -33,47 +33,62 @@
     "studio_space": "assets/images/studio-space.webp"
   },
   "works_section": {
-    "statement_html": "Piezas reales <span>sin filtros ni retoques.</span> Tinta sólida, trazo preciso y cicatrización honesta <span>en nuestra piel.</span>",
+    "statement_html": "Piezas reales <span>en movimiento y sin filtros.</span> Tinta sólida, trazo preciso y cicatrización honesta <span>en nuestra piel.</span>",
     "items": [
       {
-        "image": "assets/images/tattoo-01.webp",
-        "alt": "Tatuaje en pecho y hombros de dragón, serpiente y lettering Amor en negro y grises",
-        "title": "Dragón y serpiente",
-        "category": "blackgrey",
+        "image": "assets/videos/poster-01.webp",
+        "video": "assets/videos/video-01.mp4",
+        "alt": "Vídeo de tatuaje de espalda completa con Ganesha y mandala ornamental en blackwork",
+        "title": "Ganesha y mandala",
+        "category": "ornamental",
         "artist": "Andrés López",
-        "style_label": "Black & Grey · Pecho completo",
+        "style_label": "Ornamental · Espalda completa",
         "year": "2025",
-        "caption": "BLACK & GREY / ANDRÉS LÓPEZ · PECHO Y HOMBROS · COMPOSICIÓN INTEGRAL DE DRAGÓN, SERPIENTE Y LETTERING"
+        "caption": "ORNAMENTAL / ANDRÉS LÓPEZ · ESPALDA COMPLETA · GANESHA Y MANDALA CON PUNTILLISMO"
       },
       {
-        "image": "assets/images/tattoo-08.webp",
-        "alt": "Tatuaje realista a color en gemelo de amortiguador Öhlins rasgando la piel",
-        "title": "Amortiguador Öhlins 3D",
+        "image": "assets/videos/poster-02.webp",
+        "video": "assets/videos/video-02.mp4",
+        "alt": "Vídeo de tatuaje realista en blanco y negro de gorila con corona en la espalda",
+        "title": "Gorila y corona",
         "category": "realismo",
         "artist": "Andrés López",
-        "style_label": "Realismo Color · Gemelo",
+        "style_label": "Realismo · Espalda",
         "year": "2025",
-        "caption": "REALISMO COLOR / ANDRÉS LÓPEZ · GEMELO · EFECTO PIEL RASGADA CON VOLUMEN TRIDIMENSIONAL"
+        "caption": "REALISMO / ANDRÉS LÓPEZ · ESPALDA · GORILA CON CORONA EN SOMBRAS BLACK & GREY"
       },
       {
-        "image": "assets/images/tattoo-04.webp",
-        "alt": "Tatuaje blackwork geométrico y polinesio de manga completa en brazo",
-        "title": "Manga geométrica",
-        "category": "blackwork",
+        "image": "assets/videos/poster-03.webp",
+        "video": "assets/videos/video-03.mp4",
+        "alt": "Vídeo de tatuaje de espalda completa estilo japonés con máscara Oni y geometría en negro",
+        "title": "Máscara Oni japonesa",
+        "category": "japones",
         "artist": "Andrés López",
-        "style_label": "Blackwork · Manga completa",
-        "year": "2024",
-        "caption": "BLACKWORK / ANDRÉS LÓPEZ · BRAZO COMPLETO · GEOMETRÍA SAGRADA Y TRAMADO ORNAMENTAL"
+        "style_label": "Neojaponés · Espalda completa",
+        "year": "2025",
+        "caption": "NEOJAPONÉS / ANDRÉS LÓPEZ · ESPALDA COMPLETA · MÁSCARA ONI CON CONTRASTES EN ROJO"
       },
       {
-        "image": "assets/images/tattoo-05.webp",
-        "alt": "Tatuaje ilustrativo de anime Dragon Ball en pierna completa en blanco y negro",
-        "title": "Dragon Ball leg sleeve",
-        "category": "ilustrativo",
+        "image": "assets/videos/poster-04.webp",
+        "video": "assets/videos/video-04.mp4",
+        "alt": "Vídeo de tatuaje neojaponés en espalda completa de máscara Hannya y cráneos con toques en rojo",
+        "title": "Hannya y cráneos",
+        "category": "japones",
         "artist": "Andrés López",
-        "style_label": "Ilustrativo / Anime · Pierna completa",
+        "style_label": "Neojaponés · Espalda completa",
         "year": "2024",
-        "caption": "ILUSTRATIVO / ANDRÉS LÓPEZ · PIERNA COMPLETA · COMPOSICIÓN MANGA EN TRAMADO Y NEGRO SÓLIDO"
+        "caption": "NEOJAPONÉS / ANDRÉS LÓPEZ · ESPALDA COMPLETA · HANNYA Y CRÁNEOS EN GRAN FORMATO"
+      },
+      {
+        "image": "assets/videos/poster-05.webp",
+        "video": "assets/videos/video-05.mp4",
+        "alt": "Vídeo de tatuaje chicano de lettering en antebrazo y mano",
+        "title": "Lettering antebrazo y mano",
+        "category": "lettering",
+        "artist": "Andrés López",
+        "style_label": "Lettering · Antebrazo y mano",
+        "year": "2024",
+        "caption": "LETTERING / ANDRÉS LÓPEZ · ANTEBRAZO Y MANO · CALIGRAFÍA CHICANA PERSONALIZADA"
       }
     ]
   },
@@ -85,68 +100,56 @@
     "alt": "Andrés López tatuando en 1991 Tattoo, Cúllar Vega, Granada"
   },
   "showcase": {
-    "eyebrow": "Archivo técnico · En vídeo",
+    "eyebrow": "Archivo técnico · Sin filtros",
     "heading": "Piezas en detalle",
     "items": [
       {
-        "image": "assets/videos/poster-01.webp",
-        "alt": "Vídeo de tatuaje de espalda completa con Ganesha y mandala ornamental en blackwork",
-        "tab_title": "Ganesha y mandala",
-        "tab_subtitle": "Ornamental · Andrés López",
-        "stage_title": "Ganesha y mandala en espalda",
-        "desc": "Proyecto de espalda completa diseñado sobre la anatomía dorsal, combinando puntillismo ornamental, negros sólidos y un detalle floral en color.",
+        "image": "assets/images/tattoo-01.webp",
+        "alt": "Tatuaje en pecho y hombros de dragón, serpiente y lettering Amor en negro y grises",
+        "tab_title": "Dragón y serpiente",
+        "tab_subtitle": "Black & Grey · Andrés López",
+        "stage_title": "Dragón y serpiente en pecho",
+        "desc": "Composición integral en pecho y hombros combinando escamas de serpiente, dragón y lettering central equilibrado en negro y grises.",
         "artist": "Andrés López",
-        "zone": "Espalda completa",
+        "zone": "Pecho y hombros",
+        "duration": "Varias sesiones · Black & Grey",
+        "style": "Black & Grey"
+      },
+      {
+        "image": "assets/images/tattoo-08.webp",
+        "alt": "Tatuaje realista a color en gemelo de amortiguador Öhlins rasgando la piel",
+        "tab_title": "Amortiguador Öhlins 3D",
+        "tab_subtitle": "Realismo Color · Andrés López",
+        "stage_title": "Amortiguador Öhlins en gemelo",
+        "desc": "Pieza biomecánica a todo color con efecto de piel rasgada, brillos metálicos y volumen tridimensional adaptado al movimiento del gemelo.",
+        "artist": "Andrés López",
+        "zone": "Gemelo",
+        "duration": "1 sesión · Realismo Color",
+        "style": "Realismo Color"
+      },
+      {
+        "image": "assets/images/tattoo-04.webp",
+        "alt": "Tatuaje blackwork geométrico y polinesio de manga completa en brazo",
+        "tab_title": "Manga geométrica",
+        "tab_subtitle": "Blackwork · Andrés López",
+        "stage_title": "Manga geométrica y ornamental",
+        "desc": "Construcción simétrica adaptada a la anatomía completa del brazo, combinando geometría sagrada y tramas negras sólidas.",
+        "artist": "Andrés López",
+        "zone": "Brazo completo",
         "duration": "Varias sesiones · Blackwork",
-        "style": "Ornamental"
+        "style": "Blackwork"
       },
       {
-        "image": "assets/videos/poster-02.webp",
-        "alt": "Vídeo de tatuaje realista en blanco y negro de gorila con corona en la espalda",
-        "tab_title": "Gorila y corona",
-        "tab_subtitle": "Realismo · Andrés López",
-        "stage_title": "Gorila y corona en espalda",
-        "desc": "Pieza dorsal en Black & Grey con alto contraste en pelaje, expresión facial y detalles ornamentales en la corona.",
+        "image": "assets/images/tattoo-05.webp",
+        "alt": "Tatuaje ilustrativo de anime Dragon Ball en pierna completa en blanco y negro",
+        "tab_title": "Dragon Ball leg sleeve",
+        "tab_subtitle": "Ilustrativo / Anime · Andrés López",
+        "stage_title": "Dragon Ball en pierna completa",
+        "desc": "Proyecto integral de manga en blanco y negro con tramas, sombreado sólido y contraste nítido entre personajes.",
         "artist": "Andrés López",
-        "zone": "Espalda",
-        "duration": "Varias sesiones · Realismo",
-        "style": "Realismo"
-      },
-      {
-        "image": "assets/videos/poster-03.webp",
-        "alt": "Vídeo de tatuaje de espalda completa estilo japonés con máscara Oni y geometría en negro",
-        "tab_title": "Máscara Oni japonesa",
-        "tab_subtitle": "Neojaponés · Andrés López",
-        "stage_title": "Máscara Oni en espalda completa",
-        "desc": "Composición japonesa integral en negro sólido con contrastes de rojo en los ojos y patrones geométricos hacia el costado.",
-        "artist": "Andrés López",
-        "zone": "Espalda completa",
-        "duration": "Varias sesiones · Neojaponés",
-        "style": "Neojaponés"
-      },
-      {
-        "image": "assets/videos/poster-04.webp",
-        "alt": "Vídeo de tatuaje neojaponés en espalda completa de máscara Hannya y cráneos con toques en rojo",
-        "tab_title": "Hannya y cráneos",
-        "tab_subtitle": "Neojaponés · Andrés López",
-        "stage_title": "Hannya y cráneos en espalda",
-        "desc": "Composición de gran formato con líneas potentes y barridos de sombra en grises, rematada con acentos en rojo para aportar profundidad.",
-        "artist": "Andrés López",
-        "zone": "Espalda completa",
-        "duration": "Varias sesiones · Neojaponés",
-        "style": "Neojaponés"
-      },
-      {
-        "image": "assets/videos/poster-05.webp",
-        "alt": "Vídeo de tatuaje chicano de lettering en antebrazo y mano",
-        "tab_title": "Lettering antebrazo y mano",
-        "tab_subtitle": "Lettering · Andrés López",
-        "stage_title": "Lettering Chicano en antebrazo",
-        "desc": "Caligrafía personalizada a mano alzada cubriendo antebrazo y dorso de la mano, equilibrando rellenos oscuros, filigranas y sombreado suave.",
-        "artist": "Andrés López",
-        "zone": "Antebrazo y mano",
-        "duration": "1 sesión · Lettering",
-        "style": "Lettering"
+        "zone": "Pierna completa",
+        "duration": "Varias sesiones · Ilustrativo",
+        "style": "Ilustrativo"
       }
     ]
   },
