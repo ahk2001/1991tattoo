@@ -29,7 +29,7 @@
       ]
     },
     {
-      "source": "/assets/images/(.*)",
+      "source": "/assets/(images|videos)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",

@@ -28,15 +28,15 @@
     "email": ""
   },
   "images": {
-    "hero_desktop": "assets/images/homedesktop.png",
-    "hero_mobile": "assets/images/homemobile.png",
-    "studio_space": "assets/images/studio-space.png"
+    "hero_desktop": "assets/images/homedesktop.webp",
+    "hero_mobile": "assets/images/homemobile.webp",
+    "studio_space": "assets/images/studio-space.webp"
   },
   "works_section": {
     "statement_html": "Piezas reales <span>sin filtros ni retoques.</span> Tinta sólida, trazo preciso y cicatrización honesta <span>en nuestra piel.</span>",
     "items": [
       {
-        "image": "assets/images/tattoo-01.jpg",
+        "image": "assets/images/tattoo-01.webp",
         "alt": "Tatuaje en pecho y hombros de dragón, serpiente y lettering Amor en negro y grises",
         "title": "Dragón y serpiente",
         "category": "blackgrey",
@@ -46,27 +46,17 @@
         "caption": "BLACK & GREY / ANDRÉS LÓPEZ · PECHO Y HOMBROS · COMPOSICIÓN INTEGRAL DE DRAGÓN, SERPIENTE Y LETTERING"
       },
       {
-        "image": "assets/images/tattoo-02.jpg",
-        "alt": "Tatuaje de espalda completa estilo japonés con máscara Oni y geometría en negro",
-        "title": "Máscara Oni",
-        "category": "japones",
-        "artist": "Andrés López",
-        "style_label": "Neojaponés · Espalda completa",
-        "year": "2025",
-        "caption": "NEOJAPONÉS / ANDRÉS LÓPEZ · ESPALDA COMPLETA · MÁSCARA ONI CON CONTRASTES EN NEGRO Y ROJO"
-      },
-      {
-        "image": "assets/images/tattoo-03.jpg",
-        "alt": "Tatuaje realista en blanco y negro de gorila con corona en la espalda",
-        "title": "Gorila y corona",
+        "image": "assets/images/tattoo-08.webp",
+        "alt": "Tatuaje realista a color en gemelo de amortiguador Öhlins rasgando la piel",
+        "title": "Amortiguador Öhlins 3D",
         "category": "realismo",
         "artist": "Andrés López",
-        "style_label": "Realismo · Espalda",
+        "style_label": "Realismo Color · Gemelo",
         "year": "2025",
-        "caption": "REALISMO / ANDRÉS LÓPEZ · ESPALDA · GORILA CON CORONA EN SOMBRAS BLACK & GREY"
+        "caption": "REALISMO COLOR / ANDRÉS LÓPEZ · GEMELO · EFECTO PIEL RASGADA CON VOLUMEN TRIDIMENSIONAL"
       },
       {
-        "image": "assets/images/tattoo-04.jpg",
+        "image": "assets/images/tattoo-04.webp",
         "alt": "Tatuaje blackwork geométrico y polinesio de manga completa en brazo",
         "title": "Manga geométrica",
         "category": "blackwork",
@@ -76,7 +66,7 @@
         "caption": "BLACKWORK / ANDRÉS LÓPEZ · BRAZO COMPLETO · GEOMETRÍA SAGRADA Y TRAMADO ORNAMENTAL"
       },
       {
-        "image": "assets/images/tattoo-05.jpg",
+        "image": "assets/images/tattoo-05.webp",
         "alt": "Tatuaje ilustrativo de anime Dragon Ball en pierna completa en blanco y negro",
         "title": "Dragon Ball leg sleeve",
         "category": "ilustrativo",
@@ -91,16 +81,16 @@
     "role_eyebrow": "Artista residente · Fundador",
     "name": "Andrés López",
     "specialty": "Black & Grey, Neojaponés & Ilustrativo",
-    "image": "assets/images/artist-01.png",
+    "image": "assets/images/artist-01.webp",
     "alt": "Andrés López tatuando en 1991 Tattoo, Cúllar Vega, Granada"
   },
   "showcase": {
-    "eyebrow": "Archivo técnico · Sin filtros",
+    "eyebrow": "Archivo técnico · En vídeo",
     "heading": "Piezas en detalle",
     "items": [
       {
-        "image": "assets/images/tattoo-06.jpg",
-        "alt": "Tatuaje de espalda completa con Ganesha y mandala ornamental en blackwork",
+        "image": "assets/videos/poster-01.webp",
+        "alt": "Vídeo de tatuaje de espalda completa con Ganesha y mandala ornamental en blackwork",
         "tab_title": "Ganesha y mandala",
         "tab_subtitle": "Ornamental · Andrés López",
         "stage_title": "Ganesha y mandala en espalda",
@@ -111,32 +101,44 @@
         "style": "Ornamental"
       },
       {
-        "image": "assets/images/tattoo-07.jpg",
-        "alt": "Tatuaje neojaponés en espalda completa de máscara Hannya y cráneos con toques en rojo",
-        "tab_title": "Hannya y cráneos",
+        "image": "assets/videos/poster-02.webp",
+        "alt": "Vídeo de tatuaje realista en blanco y negro de gorila con corona en la espalda",
+        "tab_title": "Gorila y corona",
+        "tab_subtitle": "Realismo · Andrés López",
+        "stage_title": "Gorila y corona en espalda",
+        "desc": "Pieza dorsal en Black & Grey con alto contraste en pelaje, expresión facial y detalles ornamentales en la corona.",
+        "artist": "Andrés López",
+        "zone": "Espalda",
+        "duration": "Varias sesiones · Realismo",
+        "style": "Realismo"
+      },
+      {
+        "image": "assets/videos/poster-03.webp",
+        "alt": "Vídeo de tatuaje de espalda completa estilo japonés con máscara Oni y geometría en negro",
+        "tab_title": "Máscara Oni japonesa",
         "tab_subtitle": "Neojaponés · Andrés López",
-        "stage_title": "Hannya y cráneos en espalda",
-        "desc": "Composición de gran formato con líneas potentes y barridos de sombra en grises, rematada con acentos en rojo para aportar profundidad y lectura a distancia.",
+        "stage_title": "Máscara Oni en espalda completa",
+        "desc": "Composición japonesa integral en negro sólido con contrastes de rojo en los ojos y patrones geométricos hacia el costado.",
         "artist": "Andrés López",
         "zone": "Espalda completa",
         "duration": "Varias sesiones · Neojaponés",
         "style": "Neojaponés"
       },
       {
-        "image": "assets/images/tattoo-08.jpg",
-        "alt": "Tatuaje realista a color en gemelo de amortiguador Öhlins rasgando la piel",
-        "tab_title": "Amortiguador Öhlins 3D",
-        "tab_subtitle": "Realismo Color · Andrés López",
-        "stage_title": "Amortiguador Öhlins en gemelo",
-        "desc": "Pieza biomecánica a todo color con efecto de piel rasgada, brillos metálicos y volumen tridimensional adaptado al movimiento del gemelo.",
+        "image": "assets/videos/poster-04.webp",
+        "alt": "Vídeo de tatuaje neojaponés en espalda completa de máscara Hannya y cráneos con toques en rojo",
+        "tab_title": "Hannya y cráneos",
+        "tab_subtitle": "Neojaponés · Andrés López",
+        "stage_title": "Hannya y cráneos en espalda",
+        "desc": "Composición de gran formato con líneas potentes y barridos de sombra en grises, rematada con acentos en rojo para aportar profundidad.",
         "artist": "Andrés López",
-        "zone": "Gemelo",
-        "duration": "1 sesión · Realismo Color",
-        "style": "Realismo Color"
+        "zone": "Espalda completa",
+        "duration": "Varias sesiones · Neojaponés",
+        "style": "Neojaponés"
       },
       {
-        "image": "assets/images/tattoo-09.jpg",
-        "alt": "Tatuaje chicano de lettering en antebrazo y mano",
+        "image": "assets/videos/poster-05.webp",
+        "alt": "Vídeo de tatuaje chicano de lettering en antebrazo y mano",
         "tab_title": "Lettering antebrazo y mano",
         "tab_subtitle": "Lettering · Andrés López",
         "stage_title": "Lettering Chicano en antebrazo",

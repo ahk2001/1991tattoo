@@ -119,6 +119,7 @@
     if (!lightbox) return;
 
     const imgEl = lightbox.querySelector('#lightbox-image');
+    const videoEl = lightbox.querySelector('#lightbox-video');
     const titleEl = lightbox.querySelector('#lightbox-title');
     const metaEl = lightbox.querySelector('#lightbox-meta');
     const counterEl = lightbox.querySelector('#lightbox-counter');
@@ -129,13 +130,22 @@
     const stageEl = lightbox.querySelector('#lightbox-stage');
 
     const getVisibleCards = () =>
-      Array.from(document.querySelectorAll('.tattoo-card[data-lightbox-src]')).filter(
-        (card) => !card.classList.contains('is-hidden')
-      );
+      Array.from(
+        document.querySelectorAll('.tattoo-card[data-lightbox-src], .tattoo-card[data-lightbox-video]')
+      ).filter((card) => !card.classList.contains('is-hidden'));
 
     let activeIndex = 0;
     let lastFocused = null;
     let touchStartX = 0;
+
+    const resetLightboxVideo = () => {
+      if (!videoEl) return;
+      videoEl.pause();
+      videoEl.removeAttribute('src');
+      videoEl.removeAttribute('poster');
+      videoEl.load();
+      videoEl.hidden = true;
+    };
 
     const renderSlide = (index) => {
       const cards = getVisibleCards();
@@ -144,14 +154,34 @@
       activeIndex = (index + cards.length) % cards.length;
       const card = cards[activeIndex];
 
-      const src = card.getAttribute('data-lightbox-src');
+      const videoSrc = card.getAttribute('data-lightbox-video');
+      const posterSrc = card.getAttribute('data-lightbox-poster') || card.getAttribute('data-lightbox-src') || '';
+      const src = card.getAttribute('data-lightbox-src') || '';
       const alt = card.getAttribute('data-lightbox-alt') || '';
       const title = card.getAttribute('data-title') || '';
       const artist = card.getAttribute('data-artist') || '';
       const style = card.getAttribute('data-style') || '';
 
-      imgEl.src = src;
-      imgEl.alt = alt;
+      if (videoSrc && videoEl) {
+        imgEl.hidden = true;
+        imgEl.removeAttribute('src');
+        imgEl.alt = '';
+        videoEl.hidden = false;
+        if (posterSrc) videoEl.poster = posterSrc;
+        videoEl.muted = true;
+        videoEl.playsInline = true;
+        videoEl.loop = true;
+        videoEl.src = videoSrc;
+        videoEl.setAttribute('aria-label', alt || title);
+        videoEl.load();
+        videoEl.play().catch(() => {});
+      } else {
+        resetLightboxVideo();
+        imgEl.hidden = false;
+        imgEl.src = src;
+        imgEl.alt = alt;
+      }
+
       titleEl.textContent = title;
       metaEl.textContent = `${artist} · ${style}`;
       counterEl.textContent = `${String(activeIndex + 1).padStart(2, '0')} / ${String(
@@ -178,20 +208,23 @@
       lightbox.classList.add('is-open');
       lightbox.setAttribute('aria-hidden', 'false');
       document.body.style.overflow = 'hidden';
+      window.dispatchEvent(new CustomEvent('lightbox:toggle', { detail: { open: true } }));
       closeBtn.focus();
     };
 
     const closeLightbox = () => {
+      resetLightboxVideo();
       lightbox.classList.remove('is-open');
       lightbox.setAttribute('aria-hidden', 'true');
       document.body.style.overflow = '';
+      window.dispatchEvent(new CustomEvent('lightbox:toggle', { detail: { open: false } }));
       if (lastFocused && typeof lastFocused.focus === 'function') {
         lastFocused.focus();
       }
     };
 
     document.addEventListener('click', (event) => {
-      const card = event.target.closest('.tattoo-card[data-lightbox-src]');
+      const card = event.target.closest('.tattoo-card[data-lightbox-src], .tattoo-card[data-lightbox-video]');
       if (card) {
         openLightbox(card);
       }
@@ -241,6 +274,8 @@
      ------------------------------------------------------------------------ */
   const initShowcase = () => {
     const items = Array.from(document.querySelectorAll('.showcase-item[data-showcase-src]'));
+    const sectionEl = document.getElementById('destacados');
+    const videoEl = document.getElementById('showcase-video');
     const imgEl = document.getElementById('showcase-image');
     const titleEl = document.getElementById('showcase-title');
     const artistEl = document.getElementById('showcase-artist');
@@ -248,10 +283,25 @@
     const durationEl = document.getElementById('showcase-duration');
     const whatsappEl = document.getElementById('showcase-whatsapp');
 
-    if (!items.length || !imgEl) return;
+    if (!items.length || (!videoEl && !imgEl)) return;
+
+    const playVideoSafe = (vid) => {
+      if (!vid) return;
+      vid.muted = true;
+      const p = vid.play();
+      if (p && typeof p.catch === 'function') {
+        p.catch(() => {});
+      }
+    };
+
+    const pauseVideoSafe = (vid) => {
+      if (!vid || vid.paused) return;
+      vid.pause();
+    };
 
     const buildMobilePanel = (item) => {
       const src = item.getAttribute('data-showcase-src') || '';
+      const videoSrc = item.getAttribute('data-showcase-video') || '';
       const alt = item.getAttribute('data-showcase-alt') || '';
       const title = item.getAttribute('data-showcase-title') || '';
       const artist = item.getAttribute('data-showcase-artist') || '';
@@ -266,10 +316,24 @@
 
       const media = document.createElement('div');
       media.className = 'showcase-media';
-      const img = document.createElement('img');
-      img.src = src;
-      img.alt = alt;
-      media.appendChild(img);
+      if (videoSrc) {
+        const vid = document.createElement('video');
+        vid.src = videoSrc;
+        if (src) vid.poster = src;
+        vid.setAttribute('aria-label', alt);
+        vid.muted = true;
+        vid.loop = true;
+        vid.playsInline = true;
+        vid.preload = 'metadata';
+        media.appendChild(vid);
+      } else {
+        const img = document.createElement('img');
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        img.src = src;
+        img.alt = alt;
+        media.appendChild(img);
+      }
 
       const caption = document.createElement('div');
       caption.className = 'showcase-caption';
@@ -334,9 +398,11 @@
     const openMobilePanel = (panel) => {
       panel.classList.add('is-open');
       panel.style.maxHeight = `${panel.scrollHeight}px`;
+      playVideoSafe(panel.querySelector('video'));
     };
 
     const closeMobilePanel = (panel) => {
+      pauseVideoSafe(panel.querySelector('video'));
       if (!panel.classList.contains('is-open')) {
         panel.style.maxHeight = '0px';
         return;
@@ -350,8 +416,16 @@
 
     panels.forEach((panel) => {
       const img = panel.querySelector('img');
+      const vid = panel.querySelector('video');
       if (img) {
         img.addEventListener('load', () => {
+          if (panel.classList.contains('is-open')) {
+            panel.style.maxHeight = `${panel.scrollHeight}px`;
+          }
+        });
+      }
+      if (vid) {
+        vid.addEventListener('loadedmetadata', () => {
           if (panel.classList.contains('is-open')) {
             panel.style.maxHeight = `${panel.scrollHeight}px`;
           }
@@ -377,9 +451,22 @@
       const artist = item.getAttribute('data-showcase-artist') || '';
       const zone = item.getAttribute('data-showcase-zone') || '';
       const duration = item.getAttribute('data-showcase-duration') || '';
+      const posterSrc = item.getAttribute('data-showcase-src') || '';
+      const videoSrc = item.getAttribute('data-showcase-video') || '';
+      const alt = item.getAttribute('data-showcase-alt') || '';
 
-      imgEl.src = item.getAttribute('data-showcase-src') || '';
-      imgEl.alt = item.getAttribute('data-showcase-alt') || '';
+      if (videoEl && videoSrc) {
+        if (posterSrc) videoEl.poster = posterSrc;
+        videoEl.setAttribute('aria-label', alt);
+        if (videoEl.getAttribute('src') !== videoSrc) {
+          videoEl.src = videoSrc;
+          videoEl.load();
+        }
+        playVideoSafe(videoEl);
+      } else if (imgEl) {
+        imgEl.src = posterSrc;
+        imgEl.alt = alt;
+      }
       titleEl.textContent = title;
       artistEl.textContent = artist;
       zoneEl.textContent = zone;
@@ -417,6 +504,29 @@
         updateDesktopStage(item);
       });
     });
+
+    if (sectionEl && 'IntersectionObserver' in window) {
+      const showcaseObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            const isMobile = window.matchMedia('(max-width: 899px)').matches;
+            if (entry.isIntersecting) {
+              if (isMobile) {
+                const openPanel = panels.find((p) => p.classList.contains('is-open'));
+                if (openPanel) playVideoSafe(openPanel.querySelector('video'));
+              } else {
+                playVideoSafe(videoEl);
+              }
+            } else {
+              pauseVideoSafe(videoEl);
+              panels.forEach((p) => pauseVideoSafe(p.querySelector('video')));
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+      showcaseObserver.observe(sectionEl);
+    }
   };
 
   /* ------------------------------------------------------------------------
@@ -837,14 +947,9 @@
     }, 1400);
 
     const isMobile = window.innerWidth < 768;
-    const bgAssets = [
-      isMobile ? 'assets/images/homemobile.png' : 'assets/images/homedesktop.png',
-      'assets/images/studio-space.png'
-    ];
-
-    const domImgs = Array.from(document.querySelectorAll('img'));
+    // Preload only above-the-fold Hero asset so initial render stays light and fast
     const uniqueSrcs = Array.from(
-      new Set([...bgAssets, ...domImgs.map((img) => img.getAttribute('src')).filter(Boolean)])
+      new Set([isMobile ? 'assets/images/homemobile.webp' : 'assets/images/homedesktop.webp'].filter(Boolean))
     );
 
     const total = uniqueSrcs.length + 1;
@@ -1461,6 +1566,122 @@
     });
   };
 
+  /* ------------------------------------------------------------------------
+     2b. Portfolio Videos (Lazy Load + Autoplay on Scroll into View)
+     ------------------------------------------------------------------------ */
+  const initPortfolioVideos = () => {
+    const bands = Array.from(document.querySelectorAll('.tattoo-band'));
+    const videos = bands
+      .map((band) => ({ band, video: band.querySelector('video.tattoo-band-video') }))
+      .filter((entry) => entry.video);
+
+    if (!videos.length) return;
+
+    const hydrateVideo = (video) => {
+      if (video.dataset.hydrated === '1') return;
+      const source = video.querySelector('source[data-src]');
+      if (source) {
+        source.src = source.getAttribute('data-src') || '';
+        source.removeAttribute('data-src');
+      } else if (video.dataset.src) {
+        video.src = video.dataset.src;
+      }
+      video.dataset.hydrated = '1';
+      video.load();
+    };
+
+    let lightboxOpen = false;
+    let rafId = null;
+
+    const syncVisibleVideos = () => {
+      rafId = null;
+      const vh = window.innerHeight || 900;
+
+      if (lightboxOpen || document.hidden) {
+        videos.forEach(({ video }) => {
+          if (!video.paused) video.pause();
+        });
+        return;
+      }
+
+      videos.forEach(({ band, video }, idx) => {
+        if (band.classList.contains('is-hidden')) {
+          if (!video.paused) video.pause();
+          return;
+        }
+
+        const rect = band.getBoundingClientRect();
+        const isOnScreen = rect.bottom > vh * 0.12 && rect.top < vh * 0.88;
+
+        // With position:sticky bands, pause covered bands once the next band occupies the viewport
+        let coveredByNext = false;
+        const nextEntry = videos[idx + 1];
+        if (nextEntry && !nextEntry.band.classList.contains('is-hidden')) {
+          const nextRect = nextEntry.band.getBoundingClientRect();
+          if (nextRect.top <= vh * 0.14) {
+            coveredByNext = true;
+          }
+        }
+
+        const shouldPlay = isOnScreen && !coveredByNext;
+
+        if (rect.top < vh * 1.9 && rect.bottom > -vh * 0.6) {
+          hydrateVideo(video);
+        }
+
+        if (shouldPlay) {
+          video.muted = true;
+          video.playsInline = true;
+          if (video.paused) {
+            const p = video.play();
+            if (p && typeof p.catch === 'function') p.catch(() => {});
+          }
+        } else if (!video.paused) {
+          video.pause();
+        }
+      });
+    };
+
+    const scheduleSync = () => {
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(syncVisibleVideos);
+      }
+    };
+
+    if ('IntersectionObserver' in window) {
+      const preloadObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const v = entry.target.querySelector('video.tattoo-band-video');
+            if (v) hydrateVideo(v);
+            preloadObserver.unobserve(entry.target);
+          });
+        },
+        { rootMargin: '900px 0px' }
+      );
+
+      const playObserver = new IntersectionObserver(scheduleSync, {
+        threshold: [0, 0.15, 0.45]
+      });
+
+      videos.forEach(({ band }) => {
+        preloadObserver.observe(band);
+        playObserver.observe(band);
+      });
+    }
+
+    window.addEventListener('scroll', scheduleSync, { passive: true });
+    window.addEventListener('resize', scheduleSync, { passive: true });
+    document.addEventListener('visibilitychange', scheduleSync);
+    window.addEventListener('lightbox:toggle', (event) => {
+      lightboxOpen = Boolean(event.detail?.open);
+      scheduleSync();
+    });
+
+    scheduleSync();
+  };
+
   const boot = () => {
     resetScrollToHome();
     initWhatsAppTriage();
@@ -1471,6 +1692,7 @@
     initScrollReveal();
     initArtistParallax();
     initPortfolioFilters();
+    initPortfolioVideos();
     initLightbox();
     initShowcase();
     initFaqAccordion();
